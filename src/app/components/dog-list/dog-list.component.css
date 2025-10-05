@@ -1,0 +1,26 @@
+.list-container {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--card-shadow);
+  height: calc(100vh - 50px);
+  overflow-y: auto;
+}
+
+.list-container > div.active > app-dog-card {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-color: var(--glass-border);
+  font-weight: bold;
+}
+
+.list-container > div.active > app-dog-card .item-name {
+  color: #004e8f;
+}
+
+/* Redondeamos las esquinas del div contenedor */
+.list-container > div {
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}

@@ -1,0 +1,25 @@
+.dog-list-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border: 1px solid transparent;
+}
+
+.dog-list-item:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.item-image {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-right: 15px;
+  border: 2px solid var(--glass-border);
+}
+
+.item-name {
+  color: var(--text-primary);
+}

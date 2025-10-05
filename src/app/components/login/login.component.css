@@ -1,0 +1,56 @@
+.aero-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.glass-card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--card-shadow);
+}
+
+.form-control-aero {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--glass-border);
+  color: white;
+  border-radius: 8px;
+}
+
+.form-control-aero::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.form-control-aero:focus {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.25);
+  color: white;
+}
+
+.btn-aero {
+  background: linear-gradient(45deg, #009efd, #2af598);
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.btn-aero:hover {
+  transform: scale(1.05);
+}
+
+.error-container {
+  text-align: right;
+  margin-top: 4px;
+  color: rgba(255, 0, 0, 1);
+  font-size: 0.85rem;
+  font-weight: 500;
+}

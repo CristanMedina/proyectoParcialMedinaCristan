@@ -1,0 +1,20 @@
+<div class="row gx-4 p-4">
+
+  <div class="col-md-4">
+    <div class="list-container p-3">
+      <h4 class="mb-3 text-white">Razas de Perros</h4>
+      @for(dog of dogs; track dog.id) {
+        <div [class.active]="dog.id === selectedDog.id">
+          <app-dog-card
+            [dog]="dog"
+            (dogSelected)="onDogSelected($event)">
+          </app-dog-card>
+        </div>
+      }
+    </div>
+  </div>
+
+  <div class="col-md-8">
+    <app-dog-detail [dog]="selectedDog"></app-dog-detail>
+  </div>
+</div>

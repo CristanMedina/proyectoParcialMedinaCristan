@@ -1,1 +1,19 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+:root {
+  --aero-blue-start: #72c6ef;
+  --aero-blue-end: #004e8f;
+  --glass-bg: rgba(255, 255, 255, 0.3);
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --text-primary: #1a2b4b;
+  --text-secondary: #3a5b8a;
+  --card-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+  --border-radius: 12px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, var(--aero-blue-start), var(--aero-blue-end));
+  background-attachment: fixed; /* Fija el fondo para que no se mueva con el scroll */
+  color: var(--text-primary);
+}

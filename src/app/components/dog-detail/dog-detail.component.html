@@ -1,0 +1,59 @@
+@if (dog) {
+  <div class="card glass-card shadow-lg">
+    <div class="card-body p-4">
+
+      <div class="text-center mb-4">
+        <img
+          [src]="'assets/' + dog.attributes.imageUrl"
+          [alt]="dog.attributes.name"
+          class="dog-image">
+        <h2 class="text-center text-white mt-3 mb-1">{{ dog.attributes.name }}</h2>
+        <p class="text-center text-white-50">ID: {{ dog.id }}</p>
+      </div>
+
+      <div class="detail-section p-3 mb-3">
+        <h5 class="section-title">Descripción</h5>
+        <p class="mb-0 text-white">{{ dog.attributes.description }}</p>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-6 mb-3">
+          <div class="detail-section p-3 h-100">
+            <h5 class="section-title">Tiempo de vida</h5>
+            <p class="stat-value">{{ dog.attributes.life.min }} - {{ dog.attributes.life.max }} <small class="stat-unit">años</small></p>
+            <hr class="stat-divider">
+            <h5 class="section-title">Hipoalergénico</h5>
+            @if (dog.attributes.hypoallergenic) {
+              <p class="stat-value text-success">Sí</p>
+            } @else {
+              <p class="stat-value text-warning">No</p>
+            }
+          </div>
+        </div>
+
+        <div class="col-lg-6 mb-3">
+          <div class="detail-section p-3 h-100">
+            <h5 class="section-title">Peso Promedio</h5>
+            <div class="d-flex justify-content-around">
+              <div class="text-center">
+                <p class="stat-value mb-0">{{ dog.attributes.male_weight.min }} - {{ dog.attributes.male_weight.max }}</p>
+                <small class="stat-unit">Macho (kg)</small>
+              </div>
+              <div class="text-center">
+                <p class="stat-value mb-0">{{ dog.attributes.female_weight.min }} - {{ dog.attributes.female_weight.max }}</p>
+                <small class="stat-unit">Hembra (kg)</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+} @else {
+  <div class="card glass-card">
+    <div class="card-body text-center p-5">
+      <p class="text-white h5">Selecciona una raza de la lista para ver sus detalles.</p>
+    </div>
+  </div>
+}

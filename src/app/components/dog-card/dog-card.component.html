@@ -1,0 +1,4 @@
+<div class="dog-list-item" (click)="selectCard()">
+  <img [src]="'assets/' + dog.attributes.imageUrl" class="item-image" [alt]="dog.attributes.name">
+  <span class="item-name">{{ dog.attributes.name }}</span>
+</div>

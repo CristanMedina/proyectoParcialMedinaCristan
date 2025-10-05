@@ -1,0 +1,47 @@
+<div class="aero-container">
+
+  <div class="card glass-card shadow-lg">
+    <div class="card-body p-4">
+      <h3 class="card-title text-center mb-4 text-white">Iniciar Sesión</h3>
+
+      <form (ngSubmit)="onLogin()">
+        <div class="mb-3">
+          <label for="usuario" class="form-label text-white">Usuario</label>
+          <input
+            type="text"
+            id="usuario"
+            name="usuario"
+            class="form-control form-control-aero"
+            [(ngModel)]="user">
+
+          @if (userError) {
+            <div class="error-container">
+              <small>El usuario no puede estar vacío</small>
+            </div>
+          }
+        </div>
+
+        <div class="mb-3">
+          <label for="clave" class="form-label text-white">Contraseña</label>
+          <input
+            type="password"
+            id="clave"
+            name="clave"
+            class="form-control form-control-aero"
+            [(ngModel)]="password">
+
+          @if (passwordError) {
+            <div class="error-container">
+              <small>La clave no puede estar vacía</small>
+            </div>
+          }
+        </div>
+
+        <div class="d-grid mt-4">
+          <button type="submit" class="btn btn-aero">Ingresar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</div>
